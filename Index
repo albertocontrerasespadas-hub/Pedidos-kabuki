@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pedidos Kabuki</title>
   <script>
-    window.location.replace("PEGA_AQUI_TU_URL_DE_APPS_SCRIPT");
+    window.location.replace("https://script.google.com/macros/s/AKfycbzqgEhbMYQ8mPyst-5LSAD91dh07gYZiWVmvfI8dA1VqMCTbe4bFu6djfXy_BmzrzsX/exec");
   </script>
 </head>
 <body>
